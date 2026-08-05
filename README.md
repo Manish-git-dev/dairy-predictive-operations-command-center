@@ -14,3 +14,5 @@ Starter folder structure for the AI-powered dairy cooperative operations platfor
 3. Start backend and frontend development servers.
 
 This package intentionally contains placeholder source files so each major requirement has a clear home for implementation.
+# dairy-predictive-operations-command-center
+# dairy-predictive-operations-command-center
